@@ -48,6 +48,8 @@ entities:
           - dps_val: perfect
             value: comfort
           - dps_val: power
+            value: quick
+          - dps_val: boost
             value: boost
       - id: 106
         name: temperature_unit
